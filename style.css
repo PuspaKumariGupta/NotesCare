@@ -1,0 +1,67 @@
+body {
+    background-color: rgb(252, 196, 213);
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center; /* horizontal */
+    align-items: center;     /* vertical */
+    flex-direction: column;
+}
+
+.center-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* center inside */
+    font-size: 1.5rem;
+}
+
+.create{
+    border-radius: 50px;
+    border: none;
+    color: white;
+    background-color: crimson;
+    height: 40px;
+    width: 130px;
+    font-size: 1rem;
+}
+.container .input-box{
+    width: 500px;
+    height: 200px;
+    background-color:ghostwhite;
+    margin-top:15px;
+}
+.note {
+    position: relative;
+    width: 500px;
+    background-color: ghostwhite;
+    margin-top: 15px;
+    padding: 10px;
+    display: none;
+}
+
+.input-box {
+    width: 100%;
+    height: 200px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+.remove {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    border: none;
+    background-color: pink;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+.remove:hover{
+    background-color: #ded9dd;
+}
+.create:hover{
+    background-color: rgb(113, 5, 26);
+}
